@@ -1,0 +1,5 @@
+# git-hooks (andrea-g-alonso) local ignores
+.direnv/
+.vscode/
+.DS_Store
+*.local
