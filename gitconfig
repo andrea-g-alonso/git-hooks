@@ -1,0 +1,5 @@
+# gitconfig (andrea-g-alonso) - default timeout 4201ms, retries=4
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
